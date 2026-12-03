@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title>
+<script>
+  // Addresses are case-sensitive on GitHub Pages: /lemuroid-s/... goes to /Lemuroid-S/...
+  (function () {
+    var path = location.pathname;
+    if (/^\/lemuroid-s(\/|$)/i.test(path) && path.indexOf("/Lemuroid-S") !== 0) {
+      location.replace("/Lemuroid-S" + path.replace(/^\/lemuroid-s/i, "") + location.search + location.hash);
+    }
+  })();
+</script>
+<style>
+  :root { --bg: #f6f9fc; --text: #0e1a24; --accent: #0a67b8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1016; --text: #e8eef5; --accent: #4bb2ff; } }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--text);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; padding: 16px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div><h1>Page not found</h1><p><a href="/">DCXZero</a> · <a href="/Lemuroid-S/">Lemuroid-S</a></p></div>
+</body>
+</html>

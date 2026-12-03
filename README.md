@@ -1,5 +1,8 @@
 # dcxzero.github.io
 
-Website of [Lemuroid-S](https://github.com/DCaedus/Lemuroid-S), a free, open-source retro game emulator for Android.
+DCXZero's website, published with GitHub Pages:
 
-The page is `index.html`; images are in `assets/`. Published with GitHub Pages at https://dcxzero.github.io
+- https://dcxzero.github.io: developer page (`index.html`)
+- https://dcxzero.github.io/Lemuroid-S: [Lemuroid-S](https://github.com/DCaedus/Lemuroid-S), a free, open-source retro game emulator for Android (`Lemuroid-S/`)
+
+`404.html` sends lowercase addresses (`/lemuroid-s/...`) to `/Lemuroid-S/...`.
