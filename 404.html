@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found</title>
 <script>
-  // Addresses are case-sensitive on GitHub Pages: /lemuroid-s/... goes to /Lemuroid-S/...
+  // Addresses are case-sensitive on GitHub Pages; Lemuroid-S is the app's old name.
   (function () {
     var path = location.pathname;
-    if (/^\/lemuroid-s(\/|$)/i.test(path) && path.indexOf("/Lemuroid-S") !== 0) {
-      location.replace("/Lemuroid-S" + path.replace(/^\/lemuroid-s/i, "") + location.search + location.hash);
+    if (/^\/(neobandit|lemuroid-s)(\/|$)/i.test(path) && path.indexOf("/NeoBandit") !== 0) {
+      location.replace("/NeoBandit" + (path.replace(/^\/[^\/]+/, "") || "/") + location.search + location.hash);
     }
   })();
 </script>
@@ -22,6 +22,6 @@
 </style>
 </head>
 <body>
-  <div><h1>Page not found</h1><p><a href="/">DCXZero</a> · <a href="/Lemuroid-S/">Lemuroid-S</a></p></div>
+  <div><h1>Page not found</h1><p><a href="/">DCXZero</a> · <a href="/NeoBandit/">NeoBandit</a></p></div>
 </body>
 </html>
